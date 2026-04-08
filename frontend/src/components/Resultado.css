@@ -1,0 +1,32 @@
+.resultado {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.resultado h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    opacity: 0.9;
+}
+
+.total-ur {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.monto {
+    font-size: 36px;
+    font-weight: bold;
+    color: #ffd700;
+    margin: 15px 0;
+}
+
+.detalle {
+    margin-top: 15px;
+    font-size: 12px;
+    opacity: 0.8;
+}

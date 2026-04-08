@@ -1,0 +1,40 @@
+.tabla-container {
+    overflow-x: auto;
+    margin-bottom: 30px;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla th,
+.tabla td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.tabla th {
+    background: #1e3c72;
+    color: white;
+    font-weight: 600;
+}
+
+.tabla tr:hover {
+    background: #f5f5f5;
+}
+
+.cantidad-input {
+    width: 100px;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.cantidad-input:focus {
+    outline: none;
+    border-color: #1e3c72;
+}
